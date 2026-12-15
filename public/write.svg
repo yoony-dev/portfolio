@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 225">
+ <defs><linearGradient id="paint" x2=".75" y2="1"><stop stop-color="#ffb892"/><stop offset=".65" stop-color="#fe794d"/><stop offset="1" stop-color="#de4924"/></linearGradient>
+ <linearGradient id="paper" x2=".5" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#ffffff" stop-opacity=".72"/></linearGradient>
+ <linearGradient id="gold" x2=".7" y2="1"><stop stop-color="#fff7b0"/><stop offset=".5" stop-color="#ffc644"/><stop offset="1" stop-color="#ff9520"/></linearGradient>
+ <filter id="shadow" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#de4924" flood-opacity=".23"/></filter>
+ <path id="spark" d="M0 -12Q2 -2 11 0Q2 2 0 12Q-2 2 -11 0Q-2 -2 0 -12"/></defs>
+ <g fill="none" stroke="white" opacity=".53"><circle cx="270" cy="113" r="161"/><circle cx="270" cy="113" r="205"/></g>
+ <use href="#spark" x="114" y="119" fill="#ffb892"/><use href="#spark" x="407" y="57" fill="white"/><circle cx="392" cy="171" r="5" fill="#ffb892"/><g filter="url(#shadow)"><rect x="198" y="42" width="139" height="151" rx="16" transform="rotate(-14 268 118)" fill="url(#paint)"/>
+  <g transform="rotate(7 270 110)"><rect x="211" y="27" width="135" height="164" rx="15" fill="#ffc09f"/><rect x="209" y="24" width="135" height="162" rx="15" fill="white"/>
+  <rect x="227" y="45" width="98" height="49" rx="7" fill="#ffe0c9"/><circle cx="302" cy="60" r="8" fill="#ffad50"/><path d="M229 90l29-32 24 21 12-9 28 23H234Z" fill="url(#paint)"/>
+  <path d="M231 112h85m-85 18h76m-76 18h46" stroke="#d5ced3" stroke-width="8" stroke-linecap="round"/></g>
+  <g transform="translate(374 62) rotate(38)"><rect x="-14" y="0" width="28" height="127" rx="9" fill="url(#paint)"/><path d="M-14 22h28" stroke="#ffe9c6" stroke-width="8"/><path d="M-14 121h28L0 151Z" fill="#ffcb8f"/><path d="M-5 140H5L0 151Z" fill="#5f3e51"/><path d="M-6 28v88" stroke="#ffb77d" stroke-width="5"/></g></g></svg>
