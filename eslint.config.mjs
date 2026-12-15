@@ -6,6 +6,7 @@ const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
   globalIgnores([
+    "projects/unikong/**",
     "dist/**",
     ".vinext/**",
     ".wrangler/**",

@@ -9,7 +9,7 @@
 | [유니콩](https://yoon-market-desk.hale-cedar-8895.chatgpt.site) | 가상 자금으로 주식 매수와 매도 연습 |
 | [픽글](https://pickgle.hale-cedar-8895.chatgpt.site) | 상품 링크를 바탕으로 블로그 제목과 본문 초안 작성 |
 
-이 저장소에는 포트폴리오 웹사이트의 소스가 들어 있습니다. 유니콩과 픽글은 각각 별도로 운영됩니다.
+루트에는 포트폴리오 웹사이트가 있고, [유니콩 소스와 실행 방법](projects/unikong/README.md)은 별도 폴더에 있습니다. 유니콩과 픽글은 각각 별도로 운영됩니다.
 
 ## 로컬 실행
 
